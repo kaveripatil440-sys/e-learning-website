@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>E-Learning Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      color: #fff;
+      background-color: #121212;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.8);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      color: #00bcd4;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    section {
+      padding: 4rem 2rem;
+    }
+
+    .hero {
+      background-color:lightblue; 
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 1.5rem 2rem;
+      border-radius: 12px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: #00bcd4;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .course {
+      background: #2b2b2b;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .course:hover {
+      transform: scale(1.05);
+    }
+
+    .course h4 {
+      color: #00bcd4;
+      margin-bottom: 1rem;
+    }
+
+    .course p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    footer {
+      background: #0e0e0e;
+      text-align: center;
+      padding: 2rem;
+      color: #999;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 2rem;
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>eLearn</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#about">About</a>
+      <a href="#contact">  Contact </a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Upgrade Your Skills Online — Anytime, Anywhere</h2>
+  </section>
+
+  <section id="courses">
+    <h3 class="section-title">Popular Courses</h3>
+    <div class="courses">
+      <div class="course">
+        <h4>Web Development</h4>
+        <p>Learn HTML, CSS, JavaScript and build responsive websites.</p>
+      </div>
+      <div class="course">
+        <h4>Python Programming</h4>
+        <p>Master Python for web, data science, and automation.</p>
+      </div>
+      <div class="course">
+        <h4>Graphic Design</h4>
+        <p>Create stunning visuals using Adobe Photoshop & Illustrator.</p>
+      </div>
+      <div class="course">
+        <h4>Digital Marketing</h4>
+        <p>Grow your brand online with SEO, PPC, and social media.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h3 class="section-title">About Us</h3>
+    <p style="max-width: 800px; margin: 0 auto; text-align: center;">
+      eLearn is a platform designed to provide high-quality education for everyone, everywhere. We offer a wide range of tech and creative courses to help learners succeed in the digital world.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h3 class="section-title">Contact</h3>
+    <p style="max-width: 800px; margin: 0 auto; text-align: center;">
+      Have questions? Email us at <strong>support@elearn.com</strong> or call us at <strong>+91-9876543210</strong>. We're happy to help!
+    </p>
+  </section>
+
+  <footer>
+    <p>2025 eLearn. All Rights Reserved | Designed by Kaveri</p>
+  </footer>
+
+</body>
+</html>
